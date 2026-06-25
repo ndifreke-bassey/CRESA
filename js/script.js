@@ -1,5 +1,34 @@
 const accordions = document.querySelectorAll(".accordion");
 
+const revealItems = document.querySelectorAll(".reveal-item");
+
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) {
+          return;
+        }
+
+        entry.target.classList.add("is-visible");
+        revealObserver.unobserve(entry.target);
+      });
+    },
+    {
+      threshold: 0.12,
+      rootMargin: "0px 0px -40px 0px",
+    }
+  );
+
+  revealItems.forEach((item) => {
+    revealObserver.observe(item);
+  });
+} else {
+  revealItems.forEach((item) => {
+    item.classList.add("is-visible");
+  });
+}
+
 accordions.forEach((accordion) => {
   const panel = accordion.nextElementSibling;
   const isExpanded = accordion.classList.contains("active");
@@ -17,6 +46,12 @@ accordions.forEach((accordion) => {
 
     if (panel) {
       panel.hidden = !nextState;
+
+      if (nextState) {
+        panel.querySelectorAll(".reveal-item").forEach((item) => {
+          item.classList.add("is-visible");
+        });
+      }
     }
   });
 });

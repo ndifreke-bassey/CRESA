@@ -1,7 +1,8 @@
 .assignment-hero {
   background:
-    linear-gradient(135deg, rgba(8, 20, 37, 0.92), rgba(8, 20, 37, 0.68)),
-    radial-gradient(circle at top right, rgba(245, 184, 90, 0.22), transparent 28%);
+    radial-gradient(circle at 14% 18%, rgba(85, 214, 194, 0.14), transparent 22%),
+    radial-gradient(circle at 82% 80%, rgba(240, 124, 89, 0.16), transparent 24%),
+    linear-gradient(180deg, rgba(12, 29, 48, 0.96), rgba(7, 18, 31, 0.96));
 }
 
 .assignment-shell .assignment-card,
