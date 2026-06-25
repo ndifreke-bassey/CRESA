@@ -1,34 +1,40 @@
-// Accordion for Courses
-var acc = document.getElementsByClassName("accordion");
+const accordions = document.querySelectorAll(".accordion");
 
-for (var i = 0; i < acc.length; i++) {
-  acc[i].addEventListener("click", function () {
-    this.classList.toggle("active");
+accordions.forEach((accordion) => {
+  const panel = accordion.nextElementSibling;
+  const isExpanded = accordion.classList.contains("active");
 
-    var panel = this.nextElementSibling;
-    if (panel.style.display === "block") {
-      panel.style.display = "none";
-    } else {
-      panel.style.display = "block";
+  accordion.setAttribute("aria-expanded", String(isExpanded));
+  if (panel) {
+    panel.hidden = !isExpanded;
+  }
+
+  accordion.addEventListener("click", () => {
+    const nextState = accordion.getAttribute("aria-expanded") !== "true";
+
+    accordion.classList.toggle("active", nextState);
+    accordion.setAttribute("aria-expanded", String(nextState));
+
+    if (panel) {
+      panel.hidden = !nextState;
     }
   });
-}
+});
 
-// Back to Top Button
 const backToTopButton = document.getElementById("back-to-top");
 
-window.onscroll = function () {
-  if (
-    document.body.scrollTop > 100 ||
-    document.documentElement.scrollTop > 100
-  ) {
-    backToTopButton.style.display = "block";
-  } else {
-    backToTopButton.style.display = "none";
-  }
-};
+if (backToTopButton) {
+  const toggleBackToTopButton = () => {
+    const shouldShow =
+      document.body.scrollTop > 300 || document.documentElement.scrollTop > 300;
 
-backToTopButton.addEventListener("click", function () {
-  document.body.scrollTop = 0;
-  document.documentElement.scrollTop = 0;
-});
+    backToTopButton.style.display = shouldShow ? "inline-flex" : "none";
+  };
+
+  window.addEventListener("scroll", toggleBackToTopButton);
+  toggleBackToTopButton();
+
+  backToTopButton.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}

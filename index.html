@@ -1,129 +1,314 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CRESA</title>
-    <link rel="stylesheet" href="./css/style.css">
-</head>
-<!--Start of Tawk.to Script-->
-<script type="text/javascript">
-    var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Department of Computer and Robotics Education, University of Uyo."
+    />
+    <title>CRESA | University of Uyo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <!--Start of Tawk.to Script-->
+  <script type="text/javascript">
+    var Tawk_API = Tawk_API || {},
+      Tawk_LoadStart = new Date();
     (function () {
-        var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
-        s1.async = true;
-        s1.src = 'https://embed.tawk.to/66fe956e256fb1049b1c63b5/1i997fgp3';
-        s1.charset = 'UTF-8';
-        s1.setAttribute('crossorigin', '*');
-        s0.parentNode.insertBefore(s1, s0);
+      var s1 = document.createElement("script"),
+        s0 = document.getElementsByTagName("script")[0];
+      s1.async = true;
+      s1.src = "https://embed.tawk.to/66fe956e256fb1049b1c63b5/1i997fgp3";
+      s1.charset = "UTF-8";
+      s1.setAttribute("crossorigin", "*");
+      s0.parentNode.insertBefore(s1, s0);
     })();
-</script>
-<!--End of Tawk.to Script-->
-
-<body>
-
-    <!-- Navigation Bar -->
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="100level.html">100 Level</a></li>
-            <li><a href="200level.html">200 Level</a></li>
-            <li><a href="300level.html">300 Level</a></li>
-            <li><a href="400level.html">400 Level</a></li>
-            <li><a href="assignments.html">Assignment</a></li>
+  </script>
+  <!--End of Tawk.to Script-->
+  <body class="home-page">
+    <nav class="site-nav">
+      <div class="nav-shell">
+        <a class="brand" href="index.html" aria-label="CRESA home">
+          <span class="brand-mark">CRESA</span>
+          <span class="brand-subtitle">University of Uyo</span>
+        </a>
+        <ul class="nav-links">
+          <li><a class="current" href="index.html">Home</a></li>
+          <li><a href="100level.html">100 Level</a></li>
+          <li><a href="200level.html">200 Level</a></li>
+          <li><a href="300level.html">300 Level</a></li>
+          <li><a href="400level.html">400 Level</a></li>
+          <li><a href="assignments.html">Assignments</a></li>
         </ul>
+      </div>
     </nav>
 
-    </section>
-
-    <!-- Simple Home Page with Background Video -->
-    <section id="home">
-        <video autoplay muted loop id="bg-video">
-            <source src="background.mp4" type="video/mp4">
+    <main>
+      <section class="hero" id="home">
+        <video autoplay muted loop playsinline id="bg-video">
+          <source src="background.mp4" type="video/mp4" />
         </video>
-        <div class="welcome-text">
-            <h1>Welcome to the Department of Computer and Robotics Education</h1>
+        <div class="hero-content">
+          <span class="hero-kicker">Computer and Robotics Education</span>
+          <h1>Learn, build, and lead with modern computing education.</h1>
+          <p class="hero-copy">
+            CRESA brings academic structure, practical problem solving, and a
+            collaborative student community together in one place for every
+            level.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#announcements">Latest updates</a>
+            <a class="secondary-link" href="100level.html"
+              >Browse course levels</a
+            >
+          </div>
         </div>
-    </section>
+        <div class="hero-stats">
+          <article class="stat-card">
+            <strong>4</strong>
+            <span>academic levels organized for quick access</span>
+          </article>
+          <article class="stat-card">
+            <strong>1</strong>
+            <span>department hub for announcements, people, and materials</span>
+          </article>
+          <article class="stat-card">
+            <strong>24/7</strong>
+            <span>student-friendly access to core department information</span>
+          </article>
+        </div>
+      </section>
 
-    <!-- About the Department Section -->
-    <section id="about-department">
-        <h2>About the Department</h2>
-        <p>The Department of Computer and Robotics Education at the University of Uyo is dedicated to providing a solid
-            foundation in both theoretical and practical knowledge in computer science, programming, and robotics. Our
-            programs aim to equip students with cutting-edge skills in technology to excel in today’s fast-evolving
-            world of innovation. We offer a comprehensive curriculum designed to enhance critical thinking,
-            problem-solving, and hands-on technical expertise.</p>
-    </section>
+      <section class="content-section" id="about-department">
+        <div class="section-heading">
+          <span class="section-kicker">About the Department</span>
+          <h2>A practical path into technology, education, and innovation.</h2>
+          <p>
+            The Department of Computer and Robotics Education at the University
+            of Uyo is committed to building strong technical foundations,
+            teaching confidence, and real-world digital skills that prepare
+            students for a fast-moving technology landscape.
+          </p>
+        </div>
+        <div class="about-grid">
+          <article class="about-card">
+            <div class="card-icon">01</div>
+            <h3>Focused Curriculum</h3>
+            <p>
+              Courses are designed to balance computer science fundamentals,
+              pedagogy, and applied digital problem solving.
+            </p>
+          </article>
+          <article class="about-card">
+            <div class="card-icon">02</div>
+            <h3>Hands-On Learning</h3>
+            <p>
+              Students build practical confidence through classroom work,
+              projects, technical exploration, and collaboration.
+            </p>
+          </article>
+          <article class="about-card">
+            <div class="card-icon">03</div>
+            <h3>Future-Ready Skills</h3>
+            <p>
+              The department supports critical thinking, digital fluency, and
+              the ability to adapt to emerging tools and systems.
+            </p>
+          </article>
+        </div>
+      </section>
 
-    <!-- Meet the Team Section -->
-    <section id="meet-the-team">
-        <h2>Meet the Team</h2>
-        <div class="team-member">
-            <img src="./img/HOD.jpg" alt="HOD Photo" class="profile-pic">
-            <div class="member-info">
-                <h3>Dr. Essien</h3>
-                <p><strong>Head of Department (HOD)</strong></p>
-            </div>
+      <section class="content-section" id="meet-the-team">
+        <div class="section-heading">
+          <span class="section-kicker">Meet the Team</span>
+          <h2>Leadership shaping the CRESA student experience.</h2>
+          <p>
+            The department combines academic direction and student leadership to
+            keep communication, guidance, and representation visible.
+          </p>
         </div>
-        <div class="team-member">
-            <img src="./img/kere.jpg" alt="HOD Photo" class="profile-pic">
-            <div class="member-info">
-                <h3>Ekere Gospel</h3>
-                <p><strong>Faculty President</strong></p>
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-photo">
+              <img src="./img/HOD.jpg" alt="Dr. Essien" />
             </div>
-        </div>
-        <div class="team-member">
-            <img src="./img/abas.jpg" alt="HOD Photo" class="profile-pic">
-            <div class="member-info">
-                <h3>Abasiofon </h3>
-                <p><strong>Department President</strong></p>
+            <div class="team-info">
+              <span class="role-tag">Head of Department</span>
+              <h3>Dr. Essien</h3>
+              <p>
+                Provides academic leadership and direction for the department.
+              </p>
             </div>
+          </article>
+          <article class="team-card">
+            <div class="team-photo">
+              <img src="./img/kere.jpg" alt="Ekere Gospel" />
+            </div>
+            <div class="team-info">
+              <span class="role-tag">Faculty President</span>
+              <h3>Ekere Gospel</h3>
+              <p>
+                Supports student coordination and communication across the
+                faculty community.
+              </p>
+            </div>
+          </article>
+          <article class="team-card">
+            <div class="team-photo">
+              <img src="./img/abas.jpg" alt="Abasiofon" />
+            </div>
+            <div class="team-info">
+              <span class="role-tag">Department President</span>
+              <h3>Abasiofon</h3>
+              <p>
+                Represents departmental students and helps keep engagement
+                active.
+              </p>
+            </div>
+          </article>
         </div>
-        <!-- More team members here -->
-    </section>
+      </section>
 
-    <!-- Announcements Section -->
-    <section id="announcements">
-        <h2>Announcements</h2>
-        <p>This is to inform all students that resumption of studies for 1st semester 2023/2024 and 2024/2025 academic
-            sessions will commence on Monday, Oct 07, 2024 </p>
-        <div class="levels-announcements">
+      <section class="content-section" id="announcements">
+        <div class="section-heading">
+          <span class="section-kicker">Announcements</span>
+          <h2>Important notices, organized for quick scanning.</h2>
+          <p>
+            Department news should be easy to find. This section highlights the
+            most important updates and directs students to their level pages.
+          </p>
+        </div>
+        <div class="announcements-grid">
+          <article class="announcement-card">
+            <span class="announcement-badge">Academic Update</span>
+            <h3>Resumption Notice</h3>
+            <p class="announcement-date">Monday, October 7, 2024</p>
+            <p>
+              Archived notice: resumption for the first semester of the
+              2023/2024 and 2024/2025 academic sessions commenced on this date.
+            </p>
+            <p>
+              Students should continue to monitor their level pages for course
+              material availability and departmental guidance.
+            </p>
+          </article>
+          <article class="announcement-card">
+            <span class="announcement-badge">Level Summary</span>
+            <h3>Quick status by level</h3>
+            <p>
+              100 Level: materials are being organized by semester.
+            </p>
+            <p>
+              200 to 400 Level: classes and department activity are underway.
+            </p>
+            <p>
+              Assignment portal: a refreshed update page is now in place for
+              future rollout information.
+            </p>
+          </article>
+        </div>
+        <div class="quick-links">
+          <article class="quick-link-card">
             <h3>100 Level</h3>
-            <p>No announcements at the moment.</p>
-            <h3>200 Level - 400 Level</h3>
-            <p>School has resumed and classes have started.</p>
-            <!-- Add other levels here -->
+            <p>Start with foundational courses and first-year resources.</p>
+            <a class="secondary-link" href="100level.html">Open level page</a>
+          </article>
+          <article class="quick-link-card">
+            <h3>200 to 400 Level</h3>
+            <p>Review higher-level course groupings and semester sections.</p>
+            <a class="secondary-link" href="200level.html">Explore courses</a>
+          </article>
+          <article class="quick-link-card">
+            <h3>Assignments</h3>
+            <p>Track the upcoming portal launch and request update alerts.</p>
+            <a class="secondary-link" href="assignments.html"
+              >View assignments page</a
+            >
+          </article>
         </div>
-    </section>
+      </section>
 
-    <!-- Contact Us Section -->
-    <section id="contact-us">
-        <h2>Contact Us</h2>
-        <form>
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" required>
+      <section class="content-section" id="contact-us">
+        <div class="section-heading">
+          <span class="section-kicker">Contact</span>
+          <h2>Reach the department without hunting for the right place.</h2>
+          <p>
+            Use the form for questions or updates. The contact panel keeps the
+            department's communication priorities visible at a glance.
+          </p>
+        </div>
+        <div class="contact-grid">
+          <article class="contact-panel">
+            <h3>Department contact focus</h3>
+            <p>
+              Send course-related questions, student inquiries, and general
+              departmental messages through the form.
+            </p>
+            <div class="contact-list">
+              <div class="contact-detail">
+                <strong>Students</strong>
+                <span>Use this page to reach out for clarification and updates.</span>
+              </div>
+              <div class="contact-detail">
+                <strong>Course Access</strong>
+                <span>Level pages remain the primary location for materials.</span>
+              </div>
+              <div class="contact-detail">
+                <strong>Response Flow</strong>
+                <span>Keep messages specific so the right team can act faster.</span>
+              </div>
+            </div>
+          </article>
+          <article class="contact-panel">
+            <form>
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                required
+              />
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email address"
+                required
+              />
 
-            <label for="message">Message:</label>
-            <textarea id="message" name="message" required></textarea>
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Tell us what you need help with"
+                required
+              ></textarea>
 
-            <button type="submit">Submit</button>
-        </form>
-    </section>
+              <button type="submit">Send message</button>
+            </form>
+          </article>
+        </div>
+      </section>
+    </main>
 
-    <!-- Back to Top Button -->
-    <button id="back-to-top">Back to Top</button>
+    <button id="back-to-top" type="button">Back to top</button>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; <a href="https://linktr.ee/Eagletech1">Eagletech</a> - All Rights Reserved</p>
+    <footer class="site-footer">
+      <p>
+        &copy; <a href="https://linktr.ee/Eagletech1">Eagletech</a> - All
+        Rights Reserved
+      </p>
     </footer>
 
     <script src="./js/script.js"></script>
-</body>
-
+  </body>
 </html>

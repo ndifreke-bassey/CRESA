@@ -3,8 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/css/ass.css" />
-    <title>Assignments</title>
+    <title>CRESA | Assignments</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/ass.css" />
   </head>
   <!--Start of Tawk.to Script-->
   <script type="text/javascript">
@@ -21,43 +28,114 @@
     })();
   </script>
   <!--End of Tawk.to Script-->
-  <body>
-    <div class="container">
-      <nav>
-        <ul>
+  <body class="assignments-page">
+    <nav class="site-nav">
+      <div class="nav-shell">
+        <a class="brand" href="index.html" aria-label="CRESA home">
+          <span class="brand-mark">CRESA</span>
+          <span class="brand-subtitle">University of Uyo</span>
+        </a>
+        <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="100level.html">100 Level</a></li>
           <li><a href="200level.html">200 Level</a></li>
           <li><a href="300level.html">300 Level</a></li>
           <li><a href="400level.html">400 Level</a></li>
-          <li><a href="assignments.html">Assignments</a></li>
+          <li><a class="current" href="assignments.html">Assignments</a></li>
         </ul>
-      </nav>
+      </div>
+    </nav>
 
-      <h1>Coming Soon: Assignment Portal</h1>
-      <p>
-        A new and convenient way to access and submit your assignments is on the
-        way! Stay tuned for the launch of our assignment page, designed to make
-        your academic tasks easier to manage. Exciting updates are coming soon!
-        🚀
-      </p>
-
-      <input
-        type="email"
-        placeholder="Please enter your email address"
-        id="email"
-      />
-      <button id="notify-button">Notify Me</button>
-
-      <p class="note">Notify me when updates are available</p>
-
-      <footer>
-        <p>
-          &copy; <a href="https://linktr.ee/Eagletech1">Eagletech</a> - All
-          Rights Reserved
+    <main>
+      <section class="page-hero assignment-hero">
+        <span class="page-kicker">Assignments Portal</span>
+        <h1>A cleaner launch page for assignment updates.</h1>
+        <p class="page-copy">
+          The full assignment portal is still in progress, but this page now
+          gives students a clear status, a notification request form, and a
+          better sense of what is coming next.
         </p>
-      </footer>
-    </div>
+      </section>
+
+      <section class="assignment-shell">
+        <div class="assignment-grid">
+          <article class="assignment-card">
+            <small>Coming soon</small>
+            <h2>Assignment access will be easier to manage.</h2>
+            <p>
+              A dedicated portal is being prepared to streamline how assignments
+              are shared, tracked, and updated for students.
+            </p>
+            <p>
+              Leave an email address below if you want to be notified when
+              assignment updates become available.
+            </p>
+            <form class="notify-form">
+              <input
+                type="email"
+                placeholder="Enter your email address"
+                id="email"
+              />
+              <button id="notify-button" type="button">Notify me</button>
+            </form>
+            <p class="note">Notification requests are currently for updates only.</p>
+          </article>
+
+          <article class="assignment-card status-card">
+            <small>Launch status</small>
+            <h2>What students should expect</h2>
+            <div class="contact-list">
+              <div class="contact-detail">
+                <strong>Current</strong>
+                <span>Announcement and preview page for future rollout.</span>
+              </div>
+              <div class="contact-detail">
+                <strong>Next</strong>
+                <span>Assignment publishing and clearer level-based updates.</span>
+              </div>
+              <div class="contact-detail">
+                <strong>Goal</strong>
+                <span>Make academic tasks easier to find and manage.</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="assignment-highlights">
+          <article class="highlight-card">
+            <div class="card-icon">A</div>
+            <h3>Single update point</h3>
+            <p>
+              Students will not need to search multiple places for assignment
+              information.
+            </p>
+          </article>
+          <article class="highlight-card">
+            <div class="card-icon">B</div>
+            <h3>Better organization</h3>
+            <p>
+              The page is set up to support clearer semester and level-based
+              assignment flow.
+            </p>
+          </article>
+          <article class="highlight-card">
+            <div class="card-icon">C</div>
+            <h3>Consistent branding</h3>
+            <p>
+              The assignment experience now matches the rest of the department
+              site visually.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        &copy; <a href="https://linktr.ee/Eagletech1">Eagletech</a> - All
+        Rights Reserved
+      </p>
+    </footer>
 
     <script src="./js/ass.js"></script>
   </body>
