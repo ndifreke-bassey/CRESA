@@ -1,28 +1,68 @@
-# 🌐 Department of Computer and Robotics Education Website
+# CRESA Department Website
 
-Welcome to the official website for the Department of Computer and Robotics Education at the University of Uyo. This website serves as a comprehensive platform for students, faculty, and prospective students to explore the department's offerings and announcements.
+This repository now contains the rebuilt official website MVP for the Department of Computer and Robotics Education, University of Uyo.
 
-## About the Website
+## Current Stack
 
-The website is designed to provide essential information about the Department of Computer and Robotics Education, featuring:
+- Next.js
+- React
+- Static export for deployment
+- File-based content structure
 
-- **Responsive Design** 📱: The layout adapts seamlessly across various devices, ensuring a smooth user experience whether on desktop, tablet, or mobile.
+## Main Sections in the MVP
 
-- **Meet the Team Section** 👩‍🏫: This section introduces the faculty and staff, complete with profile images and brief descriptions, showcasing the leadership and support available within the department.
+- Home
+- About
+- Courses
+- Staff
+- Student Executives
+- Gallery / Projects
+- Contact
+- Search
+- Admin workflow page
 
-- **Course Listings** 📚: Each level page (100, 200, 300, and 400 level) provides a detailed list of courses offered in both semesters. Students can easily preview and download lecture notes for their courses.
+## Where to Update Content
 
-- **Announcements Page** 📣: A dedicated page to keep students informed about important updates and departmental news. Users can subscribe to receive notifications about upcoming announcements.
+- `content/site.js`
+- `content/about.js`
+- `content/announcements.js`
+- `content/courses.js`
+- `content/staff.js`
+- `content/student-executives.js`
+- `content/resources.js`
+- `content/gallery.js`
+- `content/checklist.js`
 
-- **Contact Form** 📧: A simple contact form allows users to reach out with questions, feedback, or inquiries directly to the department.
+## Existing Real Content Already Carried Over
 
-## Technologies Used
+- Department identity and logo
+- Homepage summary text from the live site
+- Existing homepage notice content
+- 100 Level and partial 200 Level course data from the live site
+- HOD entry from the live site
+- Existing student leader entries from the live site
 
-- **HTML5** 📝: Structure and content of the website.
-- **CSS3** 🎨: Styling and layout, including responsive design techniques.
-- **JavaScript** ⚙️: Interactivity features such as the light/dark mode toggle and email subscription functionality.
-- **Flexbox** 📐: Used for layout management to ensure responsiveness.
+## Still Pending
 
-## Acknowledgments
+- Official department history
+- Mission and vision
+- Full staff directory
+- Full executive directory
+- Official contact details
+- Resource files
+- Gallery media
 
-- This website was created to enhance communication and accessibility for the Department of Computer and Robotics Education
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Production Build
+
+```bash
+npm run build
+```
+
+Netlify is configured to publish the static export from `out/`.
