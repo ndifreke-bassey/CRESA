@@ -3,7 +3,6 @@ import {
   announcements,
   courseLevels,
   quickLinks,
-  resourceGroups,
   siteMeta,
   staffDirectory,
   studentExecutives,
@@ -13,7 +12,6 @@ import { SectionHeading } from "../components/section-heading";
 
 export default function HomePage() {
   const homeExecutives = studentExecutives.slice(0, 2);
-  const homeResources = resourceGroups.slice(0, 2);
 
   return (
     <div className="page-main">
@@ -27,9 +25,6 @@ export default function HomePage() {
           <div className="hero-actions">
             <Link href="/courses" className="button">
               Courses
-            </Link>
-            <Link href="/#resources" className="button-secondary">
-              Resources
             </Link>
             <Link href="/#announcements" className="button-secondary">
               Announcements
@@ -118,33 +113,6 @@ export default function HomePage() {
                       {item.cta || "Open notice"}
                     </a>
                   ) : null}
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="resources" className="section-shell">
-        <div className="surface-panel">
-          <SectionHeading
-            eyebrow="Resources"
-            title="Student resources and department documents."
-            description="Timetables, course materials, guides, and official documents are organised here for easy access."
-          />
-
-          <div className="resource-group-grid">
-            {homeResources.map((group) => (
-              <article key={group.title} className="resource-group-card">
-                <h3>{group.title}</h3>
-                <p>{group.description}</p>
-                <div className="resource-list">
-                  {group.items.map((item) => (
-                    <div key={item.title} className="resource-item">
-                      <strong>{item.title}</strong>
-                      <span className="download-state">{item.type}</span>
-                    </div>
-                  ))}
                 </div>
               </article>
             ))}

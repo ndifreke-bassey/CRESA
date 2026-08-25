@@ -247,7 +247,7 @@ export const courseLevels = [
     slug: "400-level",
     title: "400 Level",
     overview:
-      "Final-year courses, project guidance, and academic resources arranged by semester.",
+      "Final-year courses and project guidance arranged by semester.",
     semesters: [
       {
         name: "First Semester",

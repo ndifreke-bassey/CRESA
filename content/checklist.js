@@ -44,17 +44,6 @@ export const contentChecklist = [
     ],
   },
   {
-    section: "Resources",
-    priority: "Medium",
-    items: [
-      "Department handbook",
-      "Teaching Practice guide",
-      "SIWES guide",
-      "Final year project guide",
-      "Timetables and course outlines",
-    ],
-  },
-  {
     section: "Gallery / Projects",
     priority: "Medium",
     items: [

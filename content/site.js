@@ -5,7 +5,7 @@ export const siteMeta = {
   faculty: "Faculty of Vocational Education, Library and Information Science",
   logo: "/img/logo.png",
   welcomeMessage:
-    "Department information, level resources, and academic updates for University of Uyo students in one place.",
+    "Department information, level details, and academic updates for University of Uyo students in one place.",
   summary:
     "The Department of Computer and Robotics Education at the University of Uyo is committed to building strong technical foundations, teaching confidence, and real-world digital skills that prepare students for a fast-moving technology landscape.",
   officeAddress:
@@ -19,7 +19,6 @@ export const navigation = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Courses", href: "/courses" },
-  { label: "Resources", href: "/#resources" },
   { label: "Staff", href: "/staff" },
   { label: "Executives", href: "/student-executives" },
   { label: "Gallery", href: "/gallery" },
@@ -30,13 +29,8 @@ export const navigation = [
 export const quickLinks = [
   {
     title: "100 Level Courses",
-    description: "Start with foundational courses and first-year resources.",
+    description: "Start with foundational courses and first-year study information.",
     href: "/courses/100-level",
-  },
-  {
-    title: "Student Resources",
-    description: "Handbook, guides, and future downloadable materials.",
-    href: "/#resources",
   },
   {
     title: "Staff Directory",
@@ -75,11 +69,6 @@ export const adminCollections = [
     title: "Student Executives",
     file: "content/student-executives.js",
     description: "Executive offices, names, levels, and photos.",
-  },
-  {
-    title: "Resources",
-    file: "content/resources.js",
-    description: "Handbook, guides, past questions, outlines, and downloads.",
   },
   {
     title: "Gallery",

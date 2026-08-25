@@ -14,7 +14,7 @@ export default function SearchPage() {
       <PageHero
         eyebrow="Search"
         title="Search across the department site."
-        description="Search courses, resources, staff, student executives, announcements, and gallery content from one place."
+        description="Search courses, staff, student executives, announcements, and gallery content from one place."
         badge={{
           title: "Search scope",
           body: "All indexed content comes from local content files so it remains easy to maintain.",

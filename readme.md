@@ -29,7 +29,6 @@ This repository now contains the rebuilt official website MVP for the Department
 - `content/courses.js`
 - `content/staff.js`
 - `content/student-executives.js`
-- `content/resources.js`
 - `content/gallery.js`
 - `content/checklist.js`
 
@@ -49,7 +48,6 @@ This repository now contains the rebuilt official website MVP for the Department
 - Full staff directory
 - Full executive directory
 - Official contact details
-- Resource files
 - Gallery media
 
 ## Development

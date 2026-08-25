@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 
-const filters = ["All", "Course", "Resource", "Staff", "Executive", "Announcement", "Gallery"];
+const filters = ["All", "Course", "Staff", "Executive", "Announcement", "Gallery"];
 
 export function SearchClient({ index }) {
   const [query, setQuery] = useState("");
@@ -28,7 +28,7 @@ export function SearchClient({ index }) {
             type="search"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Search courses, resources, staff, executives, and notices"
+            placeholder="Search courses, staff, executives, and notices"
           />
         </label>
 

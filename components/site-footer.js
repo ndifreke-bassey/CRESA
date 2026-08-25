@@ -34,11 +34,11 @@ export function SiteFooter() {
         <p>
           {siteMeta.department}, {siteMeta.university}. Powered by{" "}
           <a
-            href="https://linktr.ee/eagletech1"
+            href="https://linktr.ee/eagletechhq"
             target="_blank"
             rel="noreferrer"
           >
-            Eagletech
+            Eagletech HQ
           </a>
           .
         </p>
